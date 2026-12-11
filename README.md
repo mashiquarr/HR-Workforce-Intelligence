@@ -1,6 +1,6 @@
 # HR Workforce Intelligence & People Analytics
 
-**Portfolio capstone | HR Business Partner / Talent Acquisition → People Analytics**
+**Portfolio capstone | HR Business Analyst / Talent Acquisition → People Analytics**
 
 ## Overview
 An end-to-end people analytics portfolio foundation using a synthetic dataset of 1,000 employees. It explores workforce composition, attrition, compensation, performance, satisfaction, overtime, absence and tenure.
